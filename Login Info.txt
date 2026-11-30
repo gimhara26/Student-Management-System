@@ -1,0 +1,2 @@
+app.admin.email=admin@applebay.lk
+app.admin.password=Applebay@Admin2026!

@@ -1,0 +1,18 @@
+
+### Delete the test course
+DELETE http://localhost:8080/api/courses/3
+
+### SELECT the test course
+POST http://localhost:8080/api/enrolments?studentId=2&courseId=1
+
+### Delete test student
+DELETE http://localhost:8080/api/students/4
+
+### Delete test attendance
+DELETE http://localhost:8080/api/attendance/1
+
+### Get all enrolments
+GET http://localhost:8080/api/enrolments
+
+### Delete  student
+DELETE http://localhost:8080/api/students/4
